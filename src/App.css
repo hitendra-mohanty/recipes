@@ -1,38 +1,40 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+.bg-Image{
+  position: relative;
+  background: linear-gradient(rgba(8,8,8,0.3), rgba(8,8,8,0.3)),url(https://st3.depositphotos.com/13324256/16360/i/600/depositphotos_163603140-stock-photo-woman-cutting-mushrooms.jpg);
+  background-position: center;
   min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.text-content{
+  text-align: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.header-title{
+  text-transform: uppercase;
+  letter-spacing: 18px;
+  color: rgb(227, 240, 240);
+  font-size: 85px;
+  margin-bottom: 32px;
+}
+
+.search-box{
+  padding-top: 100px !important ;
+  padding-bottom: 20px !important;
+}
+
+.search-heading{
+  font-size: 30px;
+  margin-bottom: 16px;
+}
+
+.detailsPageContent{
+  padding-top: 100px !important;
+}
+
+.style-navbar {
+  color: black;
 }
